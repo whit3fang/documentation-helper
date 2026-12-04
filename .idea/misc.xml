@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Black">
-    <option name="enabledOnReformat" value="true" />
     <option name="enabledOnSave" value="true" />
     <option name="sdkName" value="Pipenv (documentation-helper)" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="Pipenv (documentation-helper)" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="\\wsl.localhost\Ubuntu\home\gtu\courses\langchain\documentation-helper\.venv" project-jdk-type="Python SDK" />
 </project>
